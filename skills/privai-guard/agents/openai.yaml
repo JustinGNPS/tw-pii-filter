@@ -1,0 +1,6 @@
+interface:
+  display_name: "PrivAI Guard"
+  short_description: "在 Windows 安裝、設定、檢查並啟動 PrivAI Guard"
+  default_prompt: "Use $privai-guard to safely install and start PrivAI Guard on this Windows computer."
+policy:
+  allow_implicit_invocation: true
